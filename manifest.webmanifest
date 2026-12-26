@@ -1,0 +1,17 @@
+{
+  "name": "PREDICTX Football Centre",
+  "short_name": "PREDICTX",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0b1118",
+  "theme_color": "#0b1118",
+  "description": "Football fixtures, match insights and personal prediction tracker.",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
